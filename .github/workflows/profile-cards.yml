@@ -17,10 +17,10 @@ concurrency:
 
 env:
   USER_NAME: ${{ github.repository_owner }}
-  LIGHT: bg_color=FFFDF8&border_color=F3CBD9&title_color=E27396&icon_color=6CB4D9&text_color=4B4453&ring_color=E27396
-  DARK: bg_color=0D1117&border_color=30363D&title_color=F4A6BD&icon_color=8FD3F0&text_color=C9D1D9&ring_color=F4A6BD
-  STREAK_LIGHT: background=FFFDF8&border=F3CBD9&stroke=F3CBD9&ring=E27396&fire=E27396&currStreakLabel=E27396&currStreakNum=3A4A6B&sideNums=3A4A6B&sideLabels=6CB4D9&dates=8C8597
-  STREAK_DARK: background=0D1117&border=30363D&stroke=30363D&ring=F4A6BD&fire=F4A6BD&currStreakLabel=F4A6BD&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8FD3F0&dates=8B949E
+  LIGHT: bg_color=D7D1B3&border_color=B1AB93&title_color=C07C86&icon_color=676458&text_color=4E4B42&ring_color=C07C86&border_radius=0
+  DARK: bg_color=1E1D1A&border_color=3A3933&title_color=D29A9F&icon_color=B1AB93&text_color=D7D1B3&ring_color=D29A9F&border_radius=0
+  STREAK_LIGHT: background=D7D1B3&border=B1AB93&stroke=B1AB93&ring=C07C86&fire=C07C86&currStreakLabel=C07C86&currStreakNum=4E4B42&sideNums=4E4B42&sideLabels=676458&dates=676458&border_radius=0
+  STREAK_DARK: background=1E1D1A&border=3A3933&stroke=3A3933&ring=D29A9F&fire=D29A9F&currStreakLabel=D29A9F&currStreakNum=D7D1B3&sideNums=D7D1B3&sideLabels=B1AB93&dates=8C8770&border_radius=0
   LANGS: layout=compact&langs_count=6&hide=shaderlab,hlsl,glsl&card_width=420
   PIN: description_lines_count=2
 
@@ -34,8 +34,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#E27396&color_dots=#F3F0EA,#FBD9E4,#F6B8CC,#EE93B0,#E27396
-            dist/snake-dark.svg?palette=github-dark&color_snake=#F4A6BD&color_dots=#161B22,#3B2730,#6B3A4E,#A9567A,#F4A6BD
+            dist/snake.svg?color_snake=#C07C86&color_dots=#EBE8DD,#D7D1B3,#B1AB93,#8C8770,#4E4B42
+            dist/snake-dark.svg?palette=github-dark&color_snake=#D29A9F&color_dots=#161B22,#2A2925,#4E4B42,#8C8770,#D7D1B3
 
       # snk runs in Docker as root, so hand the folder back to the runner user
       - name: Fix dist permissions
